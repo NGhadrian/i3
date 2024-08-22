@@ -231,6 +231,9 @@ exec --no-startup-id unclutter
 # alternate layouts python-i3ipc required!!!
 # exec --no-startup-id ~/.config/i3/i3layout.py
 
+# Kill unfocused windows in current workspace
+# bindsym $mod+p exec --no-startup-id ~/.config/i3/kill_unfocused.py
+
 # Turn bluetooth off on startup
 exec --no-startup-id bluetoothctl power off
 
