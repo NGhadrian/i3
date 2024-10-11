@@ -64,7 +64,7 @@ floating_modifier $mod
 
 # start a terminal
 # bindsym $mod+Return exec --no-startup-id alacritty --command tmux new-session -A -s "MAINFRAME"
-bindsym $mod+Return exec --no-startup-id alacritty
+bindsym $mod+Return exec --no-startup-id st
 
 # kill focused window
 bindsym $mod+q kill
@@ -211,7 +211,7 @@ bindsym Mod1+Tab workspace back_and_forth
 exec_always --no-startup-id xrandr --output eDP --mode 1920x1080 --primary
 
 # Compositor
-exec --no-startup-id picom --config ~/.config/i3/picom.conf
+# exec --no-startup-id picom --config ~/.config/i3/picom.conf
 
 # Brightness control
 bindsym XF86MonBrightnessDown exec --no-startup-id brightnessctl set 20%-
