@@ -210,9 +210,6 @@ bindsym Mod1+Tab workspace back_and_forth
 # Display Resolution
 exec_always --no-startup-id xrandr --output eDP --mode 1920x1080 --primary
 
-# Compositor
-# exec --no-startup-id picom --config ~/.config/i3/picom.conf
-
 # Brightness control
 bindsym XF86MonBrightnessDown exec --no-startup-id brightnessctl set 20%-
 bindsym XF86MonBrightnessUp exec --no-startup-id brightnessctl set +20%
