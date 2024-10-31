@@ -167,10 +167,10 @@ bindsym XF86MonBrightnessUp exec --no-startup-id brightnessctl set +20%
 exec_always --no-startup-id feh --bg-fill ~/.config/i3/fallout.jpg
 
 # Open current wallpaper
-bindsym $mod+b exec --no-startup-id background open
+bindsym $mod+b exec --no-startup-id wallpaper --open
 
 # Next wallpaper
-bindsym $mod+n exec --no-startup-id background kill
+bindsym $mod+n exec --no-startup-id wallpaper --next
 
 # Unclutter to hide mouse pointer
 exec --no-startup-id unclutter
